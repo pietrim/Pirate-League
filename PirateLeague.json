@@ -1,6 +1,6 @@
 {
 	"Name": "Pirate League",
-	"Version": 1794154291,
+	"Version": 1795713782,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Dramaturgia: não pode usar o item.\nWe-re gonna live 4ever: só pode contra tier S, A e contra Twins.\nUnbreakable pode contra Twins.\nMFT pode para Knight.",
 	"Tiers": [
@@ -12,7 +12,9 @@
 				"285",
 				"5",
 				"52",
+				"7",
 				"258",
+				"324",
 				"13",
 				"16",
 				"17",
@@ -20,6 +22,7 @@
 				"247",
 				"19",
 				"318",
+				"20",
 				"22",
 				"23",
 				"25",
@@ -137,6 +140,7 @@
 				"190",
 				"191",
 				"192",
+				"322",
 				"194",
 				"256",
 				"195",
@@ -180,6 +184,10 @@
 				[
 					"50",
 					"128"
+				],
+				[
+					"326",
+					"107"
 				]
 			],
 			"KillerComboPerkBans": []
@@ -216,6 +224,7 @@
 				"7",
 				"38",
 				"80",
+				"325",
 				"128"
 			],
 			"KillerIndvPerkBans": [
@@ -243,8 +252,10 @@
 				"57",
 				"76",
 				"80",
+				"325",
 				"112",
 				"121",
+				"326",
 				"128",
 				"36"
 			],
@@ -271,8 +282,10 @@
 				"269",
 				"76",
 				"80",
+				"325",
 				"112",
 				"121",
+				"326",
 				"127",
 				"128",
 				"36"
@@ -306,8 +319,10 @@
 				"76",
 				"80",
 				"92",
+				"325",
 				"112",
 				"121",
+				"326",
 				"127",
 				"128",
 				"36"
@@ -347,10 +362,12 @@
 				"80",
 				"95",
 				"92",
+				"325",
 				"107",
 				"112",
 				"121",
 				"123",
+				"326",
 				"127",
 				"128",
 				"36"
@@ -3915,6 +3932,87 @@
 						1,
 						2
 					]
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": [
+						2,
+						3
+					]
+				}
+			},
+			"SurvivorOfferings": [
+				0,
+				2,
+				5
+			],
+			"KillerOfferings": [
+				5,
+				8
+			]
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				"0",
+				"9",
+				"54"
+			],
+			"BalanceTiers": [
+				0,
+				4
+			],
+			"SurvivorBalanceTiers": [
+				0,
+				4
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [
+				897,
+				898,
+				894,
+				895,
+				889,
+				892,
+				886
+			],
+			"ItemWhitelist": [
+				32,
+				5,
+				0
+			],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": [
+						1,
+						2,
+						4
+					]
+				},
+				"Med-Kit": {
+					"Addons": []
 				},
 				"Toolbox": {
 					"Addons": []
